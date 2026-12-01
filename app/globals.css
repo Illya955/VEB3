@@ -1,0 +1,22 @@
+/* Воробей Ілля, група IT-31 */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6fb; color: #1d2433; }
+header { background: #243b80; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; max-width: 960px; margin: 0 auto; padding: 16px; }
+nav a { color: #fff; text-decoration: none; font-weight: 600; }
+nav a:hover { text-decoration: underline; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px; min-height: 75vh; }
+footer { text-align: center; padding: 16px; color: #5b6478; }
+.button { display: inline-block; padding: 10px 18px; border: 0; border-radius: 8px; background: #3157c9; color: #fff; font: inherit; text-decoration: none; cursor: pointer; }
+.button:disabled { opacity: 0.6; cursor: wait; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+input, select { padding: 10px; border: 1px solid #b8c0d4; border-radius: 8px; font: inherit; }
+.filters input { flex: 1 1 240px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; padding: 0; list-style: none; }
+.card { display: flex; flex-direction: column; gap: 8px; padding: 16px; background: #fff; border: 1px solid #dde2ee; border-radius: 12px; }
+.card h2 { margin: 0; font-size: 1.05rem; }
+.card a { margin-top: auto; align-self: flex-start; }
+.form { display: flex; flex-direction: column; gap: 14px; max-width: 460px; }
+.form label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; }
+.error { color: #b3261e; font-weight: 400; font-size: 0.9rem; }
+.success { padding: 16px; border: 1px solid #2e7d32; border-radius: 12px; background: #e8f5e9; max-width: 460px; }
